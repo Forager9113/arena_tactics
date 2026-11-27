@@ -1,4 +1,4 @@
-# Simple Arena Tactics Prototype based on PDF
+# Simple Arena Tactics Prototype based on PDF 기모띠
 import pygame, random
 pygame.init()
 W,H=1000,600
